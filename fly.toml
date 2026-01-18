@@ -1,0 +1,24 @@
+app = "credential-exposure-monitor-mvp"
+primary_region = "iad"
+
+[build]
+  builder = "paketobuildpacks/builder:base"
+
+[env]
+  PORT = "8080"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = true
+  auto_start_machines = true
+  min_machines_running = 0
+  processes = ["app"]
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "512mb" # Streamlit can be heavy, but 512MB is fine for MVP.
+  cpus = 1
+
+[processes]
+  app = "streamlit run app.py --server.port 8080 --server.address 0.0.0.0"

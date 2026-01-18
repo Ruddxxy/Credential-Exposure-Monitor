@@ -1,0 +1,15 @@
+streamlit==1.32.0
+streamlit-authenticator==0.2.3
+fastapi==0.109.2
+psycopg2-binary==2.9.9
+redis==5.0.1
+tenacity==8.2.3
+sentry-sdk==1.40.5
+stripe==8.4.0
+scikit-learn==1.4.1.post1
+plotly==5.19.0
+reportlab==4.1.0
+python-dotenv==1.0.1
+bcrypt==4.1.2
+supabase==2.3.0
+requests==2.31.0
