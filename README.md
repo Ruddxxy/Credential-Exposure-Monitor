@@ -1,4 +1,4 @@
-# Credential Exposure Monitor
+# CredGuard
 
 A Streamlit-based security monitoring application that helps detect if credentials (emails, domains) have been exposed in data breaches or leaked in public code repositories.
 
